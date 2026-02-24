@@ -1,0 +1,31 @@
+{
+    "name": "provedor/gestor",
+    "description": "Sistema completo de gestão para provedores de internet",
+    "type": "project",
+    "require": {
+        "php": ">=7.4",
+        "ext-pdo": "*",
+        "ext-curl": "*",
+        "phpmailer/phpmailer": "^6.8",
+        "mpdf/mpdf": "^8.1",
+        "firebase/php-jwt": "^6.4",
+        "evilfreelancer/routeros-api-php": "^1.6"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Provedor Gestor",
+            "email": "contato@provedor.com"
+        }
+    ],
+    "minimum-stability": "stable",
+    "config": {
+        "audit": {
+            "ignore": ["PKSA-y2cr-5h3j-g3ys"]
+        }
+    }
+}
